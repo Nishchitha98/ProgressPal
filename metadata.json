@@ -1,0 +1,6 @@
+{
+  "name": "Progress Pal AI",
+  "description": "An LLM-powered student productivity and personalized study assistant with study tracking, Pomodoro timer, analytics, and Gemini AI study planning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
